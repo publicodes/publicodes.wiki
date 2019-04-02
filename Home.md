@@ -1,6 +1,6 @@
 Bienvenue !
 
-![La loi papier sur la page de droite du dessin de l'énorme livre de droit, sera (page de droite) augmentée par du code interprếtable](https://github.com/laem/syso/blob/master/source/sites/embauche.gouv.fr/images/logo.png)
+![La loi papier sur la page de droite du dessin de l'énorme livre de droit, sera (page de droite) augmentée par du code interprếtable](https://github.com/betagouv/syso/blob/master/source/sites/embauche.gouv.fr/images/logo.png)
 
 Commencez par lire ce qu'on peut appeler la [plaquette de présentation du projet](https://github.com/betagouv/publicodes/wiki/Qu'est-ce-que-c'est-%3F).
 
