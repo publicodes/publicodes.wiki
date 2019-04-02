@@ -24,6 +24,8 @@ L'idée de notre projet est de prendre clairement le parti d'inscrire toute la l
 
 Ce site présente une première version de cette syntaxe. 
 
+Pour aller plus loin, un example d'implémentation d'une fonction de calcul dans ces deux plateformes : [coder un barème](https://github.com/betagouv/publicodes/wiki/Coder-un-barème-:-publicodes-ou-OpenFisca-%3F).
+
 > (*) il couvre notamment les 3 grands domaines impôts sur le revenu, prestations sociales et prélèvements sur les salaires. Ceci grâce au travail de l'Institut des Politiques Publiques, d'Étalab et de l'Incubateur des Services numériques, services de l'État, ainsi qu'un certain nombre d'autres acteurs.
 
 > (**) Numpy est une brique logicielle qui permet en théorie au moteur de simuler des populations entières (millions d'individus) dix fois plus rapidement. Eh oui, les processeurs qui font tourner nos ordinateurs et smartphones sont souvent mal exploités !
