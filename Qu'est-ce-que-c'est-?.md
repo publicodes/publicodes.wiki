@@ -17,4 +17,4 @@ Le framework est particulièrement adapté aux administrations, qui produisent b
 Ce framework propulse déjà 2 sites en production, [mon-entreprise.fr](https://github.com/betagouv/syso) and [futureco](https://github.com/laem/futureco). 
 
 
-Prochain chapitre : [En pratique](https://github.com/betagouv/publicodes/wiki/En-pratique)
+Chapitre suivant : [En pratique](https://github.com/betagouv/publicodes/wiki/En-pratique)
