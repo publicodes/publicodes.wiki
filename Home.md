@@ -1,6 +1,6 @@
 Bienvenue !
 
-Commencez par lire ce qu'on peut appeler la plaquette de présentation du projet : [qu'est-ce que c'est ?](https://github.com/betagouv/publicodes/wiki/Qu'est-ce-que-c'est-%3F).
+Commencez par lire ce qu'on peut appeler la [plaquette de présentation du projet](https://github.com/betagouv/publicodes/wiki/Qu'est-ce-que-c'est-%3F).
 
 La documentation technique est pour l'instant [ici](https://github.com/betagouv/publicodes/wiki/En-pratique).
 
