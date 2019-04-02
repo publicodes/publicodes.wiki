@@ -91,7 +91,7 @@ Quand le modèle se complexifie, on se retrouve vite avec deux variables ayant l
  L'opérateur `barème` (le nom de la fonction) précède les opérandes `assiette` et `tranches`.
  
  > le strict équivalent serait de passer à la fonction barème non pas 2 arguments, mais un seul argument de type objet, ce qui est possible dans d'autres langages où les arguments d'une fonction peuvent être nommés.
-
+Plus de détail sur le match YAML vs Javascript [ici](https://github.com/betagouv/publicodes/wiki/Syntaxe-YAML-vs-langage-de-script-(Javascript)).
 
 A l'inverse, on peut remarquer que les portions `mon assiette + 100` et `5%` sont en **écriture infixe ou suffixe** : l'opérateur, `+` ou `%`, n'est pas déclaré avant les opérandes. 
 
