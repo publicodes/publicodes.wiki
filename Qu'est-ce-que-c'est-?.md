@@ -9,6 +9,7 @@ Le framework du même nom permet alors de :
 Aujourd'hui, beaucoup de modèles de calcul importants se cachent : 
 - dans des feuilles excel de type `calculateur_2.6.xlsx` non documentées que l'on s'envoie par mail entre collaborateurs. 
 - ou dans du code python, javascript, php sur un serveur, lisible et modifiable seulement par un développeur qui s'investit plusieurs jours. 
+- dans des outils en lignes payants comme Typeform
 
 En général, ce code caché s'accompagne alors d'une documentation texte complètement séparée, incomplète et imprécise. Ici nous partons du principes que le code doit lui-même représenter la documentation du calcul, lisible donc par tous dans le contexte personnalisé de sa situation (les données du modèle qu'il a lui-même saisi).
 
