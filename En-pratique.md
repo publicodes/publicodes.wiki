@@ -1,5 +1,4 @@
-
-# En pratique
+> :construction: Attention, pour l'instant seule une librairie de calcul a été extraite du [projet original](https://github.com/betagouv/syso), elle est documentée en partie [ici](https://github.com/betagouv/publicodes/wiki/Librairie-de-calcul). La génération de formulaires et de documentation ne l'est pas encore.
 
 Cet idéal passe aujourd'hui par une étap de compris : un code lisible écrit en français dans le format YAML, qui fait appel à des fonctions que l'on nomme mécanismes écrites en Javascript. 
 
