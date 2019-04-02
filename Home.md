@@ -8,6 +8,6 @@ Si vous le sujet vous intéresse, [cet article](https://medium.com/@l4em/letat-n
 
 Ces [notes](https://github.com/betagouv/publicodes/wiki/Notes-sur-la-construction-du-langage) éclaircissent le raisonnement qui a mené à ce langage dans le contexte des cotisations et taxes.
 
-Cette [note](https://github.com/betagouv/syso/releases/tag/v0.1-cdd-alpha) de version d'avril 2017, à l'occasion de la première mise en ligne, illustre les principes de base, tout comme la [feuille de route à cette date](https://github.com/betagouv/publicodes/wiki/Archive-:-feuille-de-route-2017) .
+Cette [note de version](https://github.com/betagouv/syso/releases/tag/v0.1-cdd-alpha) d'avril 2017, à l'occasion de la première mise en ligne, illustre les principes de base, tout comme la [feuille de route à cette date](https://github.com/betagouv/publicodes/wiki/Archive-:-feuille-de-route-2017) .
 
 D'autres projets similaires existent. D'autres produits similaires existent ! Leurs limitations, des objectifs ou des feuilles de route différents nous ont conduits ici. [Quelques explications](https://github.com/betagouv/publicodes/wiki/Projets-similaires).
