@@ -1,19 +1,18 @@
-Comment coder la règle AGIRC ?
+Comment coder la règle AGIRC, ancienne cotisation de retraite complémentaire pour les cadres (avant 2019) ?
 
 C'est un barème en taux marginaux, comme l'impôt sur le revenu  :
 
 
-
-|   |   |              |               |
-|:-:|---|--------------|---------------|
-|   |   | Tranche      | Taux marginal |
-|   |   | Entre 0 et 1 |           0 % |
-|   |   | Entre 1 et 8 |       12.75 % |
-|   |   | Plus de 8    |           0 % |
-
+|              |               |
+|--------------|---------------|
+| Tranche      | Taux marginal |
+| Entre 0 et 1 |           0 % |
+| Entre 1 et 8 |       12.75 % |
+| Plus de 8    |           0 % |
 
 
-### Dans OpenFisca, version naïve (mais exclue...)
+
+### Dans OpenFisca, version naïve (mais exclue, car non vectorielle)
 
 ```python
 class agirc_employeur(Variable):
@@ -29,8 +28,6 @@ class agirc_employeur(Variable):
 
         if (!statut_cadre)
             return 0
-
-
 
         if (salaire < plafond_sécurité_sociale)
             return 0
@@ -49,8 +46,6 @@ class agirc_employeur(Variable):
 ### Dans OpenFisca, version naïve **vectorielle** : il faut utiliser _numpy_. 
 
 
-
-
 ```python
 
 class agirc_employeur(Variable):
@@ -64,7 +59,7 @@ class agirc_employeur(Variable):
         statut_cadre = simulation.calculate('statut_cadre')
         salaire = simulation.calculate('salaire')
 
-        #NUMPY !!
+        # le bloc suivant est vectoriel, utilise la librairie Numpy
         valeur =
 
             (salaire < plafond_sécurité_sociale) * 0
@@ -245,7 +240,7 @@ On peut voir là le poids de la contrainte numpy : pour éviter qu'un contribute
 
 
 
-### Dans syso
+### Dans publicodes
 
 Le barème est aussi spécifié dans un fichier de données, mais en YAML. 
 
@@ -313,7 +308,7 @@ Et bien sûr, le code qui suit n'est lui non plus pas trivial : ce projet impose
 - il faut produire une représentation HTML (en JSX) pour pouvoir expliquer le calcul dans le navigateur
 - gérer les variables inconnues : une multiplication des deux valeurs `67.34` et `null` doit renvoyer `null` : la multiplication devient `en attente de réponses` si l'une de ses composantes l'est (sauf si cette composante est court-circuitée : dans cette expression, `var1 = varA=false && varB=null`, la valeur de `var1` est connue et vaut `false` : varB est inconnue mais a été court-circuitée
 
-Il sera bien sûr rendu plus propre et efficace. 
+C'est donc une affaire de compromis entre performance de calcul grace au vectoriel, et lisibilité de l'algorithme, chacun de ces objectifs venant avec ses contraintes.
 
 
 ```js
