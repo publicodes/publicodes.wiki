@@ -133,5 +133,8 @@ En ce qui concerne l'implémentation de ces mécanismes, c'est là où le bat bl
 
 ## Explication des mécanismes 
 
-
 [à venir]
+
+## Périodes
+
+## Formule et `applicable si`
