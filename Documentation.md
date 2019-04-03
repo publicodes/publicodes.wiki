@@ -138,3 +138,7 @@ En ce qui concerne l'implémentation de ces mécanismes, c'est là où le bat bl
 ## Périodes
 
 ## Formule et `applicable si`
+
+## Gérer l'extensionde la base
+
+Etant donné que nos règles de calcul sont écrites en YAML, c'est très facile d'écraser certaines variables pour répondre à des besoins particuliers. Par exemple, pour chacune des centaines de conventions collectives, il est possible de modifier la variable qui contient le taux de prévoyance obligatoire en modifiant simplement une portion du YAML (ou du JSON correspondant). 
