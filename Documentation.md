@@ -101,7 +101,9 @@ Ces expressions sont forcément des valeurs de l'objet YAML, donc en fin d'arbre
 
 ## Grammaire des expressions
 
-Nous avons construit une grammaire pour définir les expressions comprises par le moteur. Elle utilise la librairie Nearley.js et elle se trouve [ici](https://github.com/betagouv/syso/blob/master/source/engine/grammar.ne). Nous sommes en train de lister des exemples d'usages : [travail en cours](https://github.com/betagouv/syso/blob/master/source/engine/expressions-tests.yaml).
+Nous avons construit une grammaire pour définir les expressions comprises par le moteur. Elle utilise la librairie Nearley.js et elle se trouve [ici](https://github.com/betagouv/syso/blob/master/source/engine/grammar.ne).
+
+Pour comprendre cette grammaire un peu barbare ou découvrir simplement ce qu'elle est capable d'interpréter, voilà [une batterie de tests](https://github.com/betagouv/syso/blob/master/test/mécanismes/expressions.yaml) des plus lisibles.
 
 Elle est destinée à s'étendre, par exemple en permettant des opérations arithmétiques plus complexes avec des parenthèses, ou encore en laissant l'utilisateur écrire des nombres lisibles : 450 000 au lieu de 450000.
 
