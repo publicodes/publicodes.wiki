@@ -1,6 +1,6 @@
 > :construction: Attention, pour l'instant seule une librairie de calcul a été extraite du [projet original](https://github.com/betagouv/syso), elle est documentée en partie [ici](https://github.com/betagouv/publicodes/wiki/Librairie-de-calcul). La génération de formulaires et de documentation ne l'est pas encore.
 
-Cet idéal passe aujourd'hui par une étap de compris : un code lisible écrit en français dans le format YAML, qui fait appel à des fonctions que l'on nomme mécanismes écrites en Javascript. 
+L'idéal décrit [ici](https://github.com/betagouv/publicodes/wiki/Qu'est-ce-que-c'est-%3F) passe aujourd'hui par une étape de compris : un code lisible écrit en français dans le format YAML, qui fait appel à des fonctions que l'on nomme mécanismes écrites en Javascript. 
 
 Par exemple, pour un modèle de calcul fiscal, le code YAML ressemble à ça : 
 
@@ -55,6 +55,12 @@ Quand le modèle se complexifie, on se retrouve vite avec deux variables ayant l
 - espace: auto entrepreneur . cotisations sociales
   nom: taux
 ```
+
+## Une base de données plutôt qu'une arborescence de fichiers
+
+Dans un langage de programmation classique, les variables et fonctions seraient écrites par groupe qu'on aurait réparti dans plusieurs fichiers et dossiers. Ici tout est mis dans un fichier central, c'est en fait davantage une base de données qu'un fichier. Pourquoi ? Car le but à moyen terme c'est de ne plus éditer directement le fichier YAML mais d'éditer chaque page de la documentation directement dans le navigateur, sur le site du projet généré automatiquement par la plateforme. Si l'URL pointe sur une variable "feuille", alors on a dans l'éditeur une variable. Si c'est un espace de nom (qui contient plusieurs variables), alors on voit le panorama de toutes ces variables dans l'éditeur. Une barre de recherche interactive (équivalent au `Ctrl-K` des IDE) permet de sauter d'une variable à l'autre en mode édition.
+
+
 
  ## Attributs, mécanismes ou expressions ?
  
