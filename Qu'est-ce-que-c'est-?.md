@@ -18,7 +18,4 @@ De la même façon, la logique derrière les questions posées à l'utilisateur 
   
 Le framework est particulièrement adapté aux administrations, qui produisent beaucoup de lois, et donc beaucoup de calculs, tout en ayant l'obligation légale de les ouvrir et de les expliquer.
 
-Ce framework a déjà propulsé 2 sites en production, [mon-entreprise.fr](https://github.com/betagouv/mon-entreprise) et [futureco](https://github.com/laem/futur.eco). 
-
-
 Chapitre suivant : [En pratique](https://github.com/betagouv/publicodes/wiki/En-pratique)
