@@ -18,4 +18,4 @@ De la même façon, la logique derrière les questions posées à l'utilisateur 
   
 Le framework est particulièrement adapté aux administrations, qui produisent beaucoup de lois, et donc beaucoup de calculs, tout en ayant l'obligation légale de les ouvrir et de les expliquer.
 
-Chapitre suivant : [En pratique](https://github.com/betagouv/publicodes/wiki/En-pratique)
+Pour en savoir plus : https://publi.codes
